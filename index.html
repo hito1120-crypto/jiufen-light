@@ -17,7 +17,11 @@ body{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 button.on{background:#a4402a}
 #fade{position:fixed;inset:0;background:#0d0912;opacity:0;pointer-events:none;transition:opacity .22s}
 button{background:#3a1c18;color:#ffe3c4;border:1px solid #a4503a;border-radius:4px;padding:6px 12px;cursor:pointer}
-details{position:fixed;right:10px;bottom:10px;background:#000a;padding:6px 10px;border-radius:4px;max-width:92vw;max-height:60vh;overflow:auto}
+details{position:fixed;right:10px;bottom:10px;background:#000a;padding:6px 10px;border-radius:6px;max-width:calc(100% - 20px);box-sizing:border-box}
+details[open]{top:10px;bottom:auto;width:min(560px,calc(100% - 20px));max-height:calc(100% - 200px);overflow:auto;overscroll-behavior:contain;background:#140f1bf5;border:1px solid #a4503a;padding:0 14px 8px;z-index:5;font-size:14px;line-height:1.65;user-select:text;-webkit-user-select:text}
+details[open] summary{position:sticky;top:0;background:#140f1b;padding:9px 0;font-weight:bold;cursor:pointer}
+details h3{font-size:14px;margin:10px 0 2px;color:#ffc98a}details p{margin:0 0 4px}details ul{margin:4px 0;padding-left:18px}details a{overflow-wrap:anywhere;word-break:break-all}
+@media (max-height:500px){details[open]{left:190px;width:auto;max-height:calc(100% - 20px)}}
 a{color:#ffc98a}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
@@ -28,8 +32,17 @@ a{color:#ffc98a}
 <label id="tm">夕方<input id="time" type="range" min="0" max="100" value="40">夜</label>
 <span id="hint">WASD / 矢印:移動 ドラッグ:視点 Shift:早歩き</span></div>
 <div id="stick"><div id="knob"></div></div>
-<details><summary>写真を参考にした再現・参考写真</summary>
-<div>寸法は写真からの推定。写真は形と色の参考のみで、画像は使用していません。阿妹茶樓以外の店名・看板は架空です。<br>壁のテクスチャ(Poly Haven, CC0): Red Brick 03 / Rob Tuytel / https://polyhaven.com/a/red_brick_03, Rough Plasterbrick 05 / Rob Tuytel / https://polyhaven.com/a/rough_plasterbrick_05</div>
+<details id="src"><summary>写真を参考にした再現・根拠と参考写真</summary>
+<h3>1. 再現の範囲</h3><p>豎崎路の石段約100m(モデル上の長さ)と阿妹茶樓周辺のみ。ほかは省略か簡略化。店内と人物は作り込んでいません。石段下の先の家並みは景色です。</p>
+<h3>2. 位置・配置</h3><p>実測・地図・公的データは未使用。石段の曲がりは数式、踊り場2か所は演出、茶樓の位置は写真からの推定(根拠の1枚は不明)。茶樓前の通路は歩行用の追加で、実在は未確認。</p>
+<h3>3. 標高・地形</h3><p>実標高データは未使用。斜面は石段の高さに合わせた手続き生成、山は円すいを変形した簡略な造形、海は平らな円盤です。</p>
+<h3>4. 建物</h3><p>通りの建物は固定の乱数で生成(幅約4〜7m、1〜3階、窓の数と屋根の形も自動)。茶樓が見えるよう手前を平屋にし、奥の2棟は低く暗くしています。</p><p>阿妹茶樓は写真を参考に手作りした外観。幅15m・奥行10m・3層はモデル上の推定値で、実在の寸法ではありません。</p>
+<h3>5. 石段</h3><p>モデル上は212段、蹴上0.15m、踏面0.42m、高低差31.8m、幅約2.8〜4.0m(踊り場4.7m)。実物の段数や寸法ではありません。</p>
+<h3>6. 看板・店名</h3><p>阿妹茶樓以外の店名・看板は架空です。茶樓の入口の対聯と「茶藝」の看板も演出です。</p>
+<h3>7. 提灯</h3><p>このモデルでは521個。数・大きさ・配置・揺れは演出で、実際の数や位置ではありません。</p>
+<h3>8. 質感・色・光</h3><p>石段・窓・屋根・看板・提灯の質感は手続き生成、通りの建物の壁はCC0素材。色、夕暮れの空、霧、灯り、時間の変化は演出です。</p>
+<p>Red Brick 03 / Rob Tuytel (CC0) — <a href="https://polyhaven.com/a/red_brick_03" target="_blank" rel="noopener">https://polyhaven.com/a/red_brick_03</a><br>Rough Plasterbrick 05 / Rob Tuytel (CC0) — <a href="https://polyhaven.com/a/rough_plasterbrick_05" target="_blank" rel="noopener">https://polyhaven.com/a/rough_plasterbrick_05</a></p>
+<h3>9. 参考写真</h3><p>参考写真は Wikimedia Commons の6点で、形と色の参考のみです。写真画像そのものは使用していません。</p>
 <ul>
 <li>Σ64, CC BY 3.0 — <a href="https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_20110909b.jpg">https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_20110909b.jpg</a></li>
 <li>ume-y, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_in_Jiufen.jpg">https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_in_Jiufen.jpg</a></li>
@@ -37,7 +50,8 @@ a{color:#ffc98a}
 <li>Sunkenbean, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg">https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg</a></li>
 <li>y-yoshiike, CC BY 3.0 — <a href="https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E4%BB%BD_%E8%B1%8E%E5%B4%8E%E8%B7%AF,_Taiwan_-_panoramio.jpg">https://commons.wikimedia.org/wiki/File:九份_豎崎路,_Taiwan_-_panoramio.jpg</a></li>
 <li>Chensiyuan, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:1_jiufen_panorama_2015.jpg">https://commons.wikimedia.org/wiki/File:1_jiufen_panorama_2015.jpg</a></li>
-</ul></details>
+</ul>
+<h3>10. ご注意</h3><p>現地の記録や測量にもとづく正確な再現ではなく、写真を参考にした表現です。観光の道案内、設計、安全の判断には使えません。</p></details>
 <script type="module">
 import * as THREE from 'three';
 import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';

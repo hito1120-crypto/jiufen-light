@@ -34,15 +34,15 @@ a{color:#ffc98a}
 <div id="stick"><div id="knob"></div></div>
 <details id="src"><summary>写真を参考にした再現・根拠と参考写真</summary>
 <h3>1. 再現の範囲</h3><p>豎崎路の石段約100m(モデル上の長さ)と阿妹茶樓周辺のみ。ほかは省略か簡略化。店内と人物は作り込んでいません。石段下の先の家並みは景色です。</p>
-<h3>2. 位置・配置</h3><p>実測・地図・公的データは未使用。石段の曲がりは数式、踊り場2か所は演出、茶樓の位置は写真からの推定(根拠の1枚は不明)。茶樓前の通路は歩行用の追加で、実在は未確認。</p>
-<h3>3. 標高・地形</h3><p>実標高データは未使用。斜面は石段の高さに合わせた手続き生成、山は円すいを変形した簡略な造形、海は平らな円盤です。</p>
-<h3>4. 建物</h3><p>通りの建物は固定の乱数で生成(幅約4〜7m、1〜3階、窓の数と屋根の形も自動)。茶樓が見えるよう手前を平屋にし、奥の2棟は低く暗くしています。</p><p>阿妹茶樓は写真を参考に手作りした外観。幅15m・奥行10m・3層はモデル上の推定値で、実在の寸法ではありません。</p>
-<h3>5. 石段</h3><p>モデル上は212段、蹴上0.15m、踏面0.42m、高低差31.8m、幅約2.8〜4.0m(踊り場4.7m)。実物の段数や寸法ではありません。</p>
+<h3>2. 位置・配置</h3><p>石段の曲がり(平面の形)は、OpenStreetMap の豎崎路の線のうち約100mぶんを滑らかに近似した曲線です(その線との差は最大約0.57m)。空・海・山の方角は実際の方位に合わせていません。</p><p>阿妹茶樓の位置は写真からの推定です(根拠の1枚は不明)。OpenStreetMap の阿妹茶樓の点と「登って左側」という関係が合うことは確認しましたが、模型の茶樓は動かしておらず、距離は一致させていません。実在の寸法や形ではありません。</p><p>踊り場2か所は演出、茶樓前の通路は歩行用の追加で実在は未確認です。建物の位置は地図に合わせていません。実測や公的な測量データは使っていません。</p>
+<h3>3. 標高・地形</h3><p>模型の高さに実標高データは使っていません。照合として、阿妹茶樓の47m下から上へ100mの区間を30m間隔級の標高データで調べると、高低差は Copernicus で29.2m、SRTM系で27.9mで、模型の31.8mとの差は約3〜4mでした。</p><p>斜面は石段の高さに合わせた手続き生成、山は円すいを変形した簡略な造形、海は平らな円盤です。</p>
+<h3>4. 建物</h3><p>通りの建物は固定の乱数で生成(幅約4〜7m、1〜3階、窓の数と屋根の形も自動)。茶樓が見えるよう手前を平屋にし、奥の2棟は低く暗くしています。通りの建物や提灯は、石段の曲がりに合わせて横にずらしています(建物の平面はわずかに斜めになります)。</p><p>阿妹茶樓は写真を参考に手作りした外観。幅15m・奥行10m・3層はモデル上の推定値で、実在の寸法ではありません。</p>
+<h3>5. 石段</h3><p>石段の曲がりは上の2のとおり地図の線を近似したものです。段数212、蹴上0.15m、踏面0.42m、高低差31.8m、幅約2.8〜4.0m(踊り場4.7m)、踊り場2か所はモデル上の値で、実物の段数や寸法ではありません。</p>
 <h3>6. 看板・店名</h3><p>阿妹茶樓以外の店名・看板は架空です。茶樓の入口の対聯と「茶藝」の看板も演出です。</p>
 <h3>7. 提灯</h3><p>このモデルでは531個。数・大きさ・配置・揺れは演出で、実際の数や位置ではありません。</p>
 <h3>8. 質感・色・光</h3><p>このページは質感を高めた「real版」です。通りの建物の壁、屋根、木部は Poly Haven のCC0素材、石段の石板・窓・看板・提灯の質感は手続き生成、左手の石垣は色を付けた多面体です。素材は実物の石や瓦ではありません。</p><p>描画はブラウザ内のリアルタイム描画(Three.js / WebGL)で、パストレーシングではありません。濡れた石段の反射は、石段下の近くの提灯84個と窓28か所の光だけを計算で映し、周囲の映り込みは石段下付近で一度撮った画像による近似です。</p><p>窓の室内の奥行き、提灯の紙の透け、接地部の陰影、もや、ぼけ、光のにじみは画面上の処理です。窓枠、雨どい、室外機は演出で足しました。色、夕暮れの空、灯り、時間の変化も演出です。</p>
 <p>Red Brick 03 / Rob Tuytel (CC0) — <a href="https://polyhaven.com/a/red_brick_03" target="_blank" rel="noopener">https://polyhaven.com/a/red_brick_03</a><br>Rough Plasterbrick 05 / Rob Tuytel (CC0) — <a href="https://polyhaven.com/a/rough_plasterbrick_05" target="_blank" rel="noopener">https://polyhaven.com/a/rough_plasterbrick_05</a><br>Grey Roof Tiles 02 / Rob Tuytel (CC0) — <a href="https://polyhaven.com/a/grey_roof_tiles_02" target="_blank" rel="noopener">https://polyhaven.com/a/grey_roof_tiles_02</a><br>Weathered Brown Planks / Dimitrios Savva, Rico Cilliers (CC0) — <a href="https://polyhaven.com/a/weathered_brown_planks" target="_blank" rel="noopener">https://polyhaven.com/a/weathered_brown_planks</a></p>
-<h3>9. 参考写真</h3><p>参考写真は Wikimedia Commons の6点で、形と色の参考のみです。写真画像そのものは使用していません。</p>
+<h3>9. 参考写真・地図と標高の出典</h3><p>参考写真は Wikimedia Commons の6点で、形と色の参考のみです。写真画像そのものは使用していません。</p>
 <ul>
 <li>Σ64, CC BY 3.0 — <a href="https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_20110909b.jpg">https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_20110909b.jpg</a></li>
 <li>ume-y, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_in_Jiufen.jpg">https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_in_Jiufen.jpg</a></li>
@@ -51,6 +51,7 @@ a{color:#ffc98a}
 <li>y-yoshiike, CC BY 3.0 — <a href="https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E4%BB%BD_%E8%B1%8E%E5%B4%8E%E8%B7%AF,_Taiwan_-_panoramio.jpg">https://commons.wikimedia.org/wiki/File:九份_豎崎路,_Taiwan_-_panoramio.jpg</a></li>
 <li>Chensiyuan, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:1_jiufen_panorama_2015.jpg">https://commons.wikimedia.org/wiki/File:1_jiufen_panorama_2015.jpg</a></li>
 </ul>
+<p>石段の線形に使用: © OpenStreetMap contributors (ODbL 1.0) — <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">https://www.openstreetmap.org/copyright</a></p><p>高低差の照合・確認に使用: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30. — <a href="https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf" target="_blank" rel="noopener">https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf</a></p><p>高低差の照合・確認に使用: SRTM data courtesy of the U.S. Geological Survey(AWS の地形タイル経由) — <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">https://github.com/tilezen/joerd/blob/master/docs/attribution.md</a></p>
 <h3>10. ご注意</h3><p>現地の記録や測量にもとづく正確な再現ではなく、写真を参考にした表現です。観光の道案内、設計、安全の判断には使えません。</p></details>
 <script type="module">
 import * as THREE from 'three';
@@ -68,7 +69,17 @@ const V=(x,y,z)=>new THREE.Vector3(x,y,z);
 const TREAD=.42,RISE=.15,LANDS=[[20,25],[46,52]];
 const isLand=s=>LANDS.some(([a,b])=>s>=a&&s<b);
 const hAt=s=>{if(s<=0)return 0;let c=s;for(const [a,b] of LANDS)c-=Math.max(0,Math.min(b,s)-a);return (Math.floor(c/TREAD+1e-6)+1)*RISE};
-const xc=s=>Math.sin(s/21)*1.3;
+const xcOld=s=>Math.sin(s/21)*1.3;
+let xc=xcOld;   // 配置の生成までは元の曲線。生成後に実線形へ曲げ直し、xc を差し替える
+// 豎崎路(OpenStreetMap, © OpenStreetMap contributors, ODbL)の線形を滑らかに近似した横ずれ量。s=-24..126, 2m刻み
+const DT=[4.66,4.567,4.439,4.287,4.121,3.946,3.764,3.576,3.382,3.184,2.982,2.778,2.568,2.346,2.101,1.826,1.525,1.213,0.9,0.592,0.297,0.026,-0.206,-0.387,-0.522,-0.626,-0.711,-0.783,-0.842,-0.885,-0.901,-0.874,-0.723,-0.399,-0.12,-0.004,-0,-0,0,0,0,0,0,-0,-0.047,-0.269,-0.586,-0.722,-0.642,-0.482,-0.228,0.154,0.662,1.253,1.875,2.499,3.113,3.706,4.26,4.751,5.173,5.538,5.869,6.181,6.48,6.768,7.044,7.31,7.566,7.813,8.05,8.276,8.481,8.649,8.76,8.793];
+const shiftAt=s=>{const t=(Math.max(-24,Math.min(126,s))+24)/2,i=Math.min(DT.length-2,t|0),f=t-i,p0=DT[Math.max(0,i-1)],p1=DT[i],p2=DT[i+1],p3=DT[Math.min(DT.length-1,i+2)];return p1+.5*f*(p2-p0+f*(2*p0-5*p1+4*p2-p3+f*(3*(p1-p2)+p3-p0)))};
+// 通りから横に30mまではそのまま追従し、70mで0にする
+const fall=u=>{const t=Math.max(0,Math.min(1,(Math.abs(u)-30)/40));return 1-t*t*(3-2*t)};
+const warpX=(x,z)=>x+shiftAt(-z)*fall(x-xcOld(-z));
+function warpGeo(g){const p=g.attributes.position,n=g.attributes.normal;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),w=fall(x-xcOld(-z));
+ if(n){const k=(shiftAt(-z+.25)-shiftAt(-z-.25))*2*w,nx=n.getX(i),ny=n.getY(i),nz=n.getZ(i)+k*nx,l=Math.hypot(nx,ny,nz)||1;n.setXYZ(i,nx/l,ny/l,nz/l)}
+ p.setX(i,x+shiftAt(-z)*w)}p.needsUpdate=true;g.boundingBox=g.boundingSphere=null}
 const wAt=s=>isLand(s)?4.7:3.35+.4*Math.sin(s/6.3)+.2*Math.sin(s/2.9+1);
 const Q=new URLSearchParams(location.search),SHOT=Q.has('shot'),MOB=Q.has('mobile')||(!SHOT&&matchMedia('(pointer:coarse)').matches);
 const uT={value:0},uL={value:2.6},uH={value:1},uF={value:1000},uS={value:1},uN={value:.4},SIGNS=[],CAND=[],LM={value:null},LIGHTS=[],OBST=[];
@@ -310,7 +321,7 @@ for(let s=3;s<96;s+=rnd(5,2.4)){const k=rnd()<.5?-1:1;if(k<0&&s>28&&s<66)continu
 // ---- 斜面・遠景の町 ----
 const ground=(x,z)=>{const s=-z,dx=x-xc(Math.max(0,Math.min(100,s)));let y=Math.max(-8,(s<100?hAt(Math.max(0,s)):hAt(100)+(s-100)*.5));
  if(Math.abs(dx)<22)y-=3.2;else y+=-3.2+(Math.abs(dx)-22)*(dx<0?-.55:.5);if(s<0)y+=s*.35;return Math.max(-55,Math.min(95,y))};
-{const g=new THREE.PlaneGeometry(520,420,200,170);g.rotateX(-Math.PI/2);g.translate(30,0,-110);const p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),far=Math.min(1,Math.abs(x)/50);let y=ground(x,z)+(Math.sin(x*.09)*Math.cos(z*.07)*3+rnd(.8,-.8))*far;if(x<-170)y-=(-170-x)*.5;p.setY(i,y)}g.computeVertexNormals();const o=new THREE.Mesh(g,std(0x24342c));o.receiveShadow=true;scene.add(o)}
+{const g=new THREE.PlaneGeometry(520,420,200,170);g.rotateX(-Math.PI/2);g.translate(30,0,-110);const p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),far=Math.min(1,Math.abs(x)/50);let y=ground(x,z)+(Math.sin(x*.09)*Math.cos(z*.07)*3+rnd(.8,-.8))*far;if(x<-170)y-=(-170-x)*.5;p.setY(i,y)}g.computeVertexNormals();warpGeo(g);const o=new THREE.Mesh(g,std(0x24342c));o.receiveShadow=true;scene.add(o)}
 for(let i=0;i<730;i++){const ex=i>=620,x=ex?rnd(32,-32):rnd(75,-95),z=ex?rnd(88,19):rnd(45,-165),s=-z,dx=x-xc(Math.max(0,Math.min(100,s)));
  if(dx>-27&&dx<10&&z<12&&s<108)continue;if(Math.abs(dx)<10&&s<108&&s>-4)continue;if(Math.abs(x)<9.5&&z>-2&&z<19)continue;
  const y=ground(x,z),w=rnd(7.5,3),d=rnd(6,3),h=rnd(6.8,2),r=rnd(.75,-.75)+(rnd()<.3?Math.PI/2:0),c=Math.cos(r),sn=Math.sin(r),roofM=pick(roofs),wall=pick(walls),t=rnd();
@@ -374,6 +385,14 @@ float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=fract(sin(do
  totalEmissiveRadiance+=acc*F*(wUp*mix(2.4,7.,wPud)+.7*(1.-wUp))+diffuseColor.rgb*vec3(.035,.04,.075);}
 #include <lights_fragment_begin>`)};m.customProgramCacheKey=()=>'wet'}}
 
+// ---- 実線形への曲げ直し(横方向のみ。高さ・奥行きは変えない) ----
+for(const list of bins.values())list.forEach(warpGeo);
+stones.forEach(warpGeo);
+for(let i=0;i<wires.length;i+=3)wires[i]=warpX(wires[i],wires[i+2]);
+for(const list of [leaves,lanterns,WINL])for(const q of list)q[0]=warpX(q[0],q[2]);
+for(const q of OBST)q[0]=warpX(q[0],q[1]);
+for(const o of SIGNS){o.position.x=o.userData.x=warpX(o.position.x,o.position.z)}
+
 // ---- 結合して配置 ----
 for(const [m,list] of bins){const o=new THREE.Mesh(mergeGeometries(list),m);o.castShadow=o.receiveShadow=!m.emissiveMap;scene.add(o)}
 {const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(wires,3));scene.add(new THREE.LineSegments(g,new THREE.LineBasicMaterial({color:0x150c0a})))}
@@ -411,6 +430,8 @@ const pl=(x,y,z,i,d=11)=>LIGHTS.push([x,y,z,i,d]);
 for(let s=2;s<100;s+=5.6)pl(xc(s)+(Math.floor(s/5.6)%2?.8:-.8),hAt(s)+2.7,-s,13,10);
 for(let i=0;i<4;i++){const x=A.x0+2+i*3.8;pl(x,A.base+2.2,-A.s+2.4,7,9);pl(x,A.base+5.6,-A.s+2.2,12,9,0xff7a30);pl(x,hAt(36)+2,-39.5,3,7)}
 pl(A.x1+2.2,A.base+3.5,-55,18,11);
+for(const q of LIGHTS)q[0]=warpX(q[0],q[2]);
+xc=s=>xcOld(s)+shiftAt(s);
 
 {const NX=256,NZ=640,A0=new Float32Array(NX*NZ),B=new Float32Array(NX*NZ),px=new Uint8Array(NX*NZ*4);
  for(const [x,y,z,i,d] of LIGHTS)for(let v=0;v<NZ;v++){const dz=(v+.5)/NZ*128-112-z;if(Math.abs(dz)>d)continue;for(let u=0;u<NX;u++){const dx=(u+.5)/NX*48-32-x,r2=dx*dx+dz*dz;if(r2>d*d)continue;const w=i*(1-r2/d/d)**2/(1+r2*.22),k=v*NX+u;A0[k]+=w;B[k]+=w*y}}
@@ -462,7 +483,7 @@ function place(){camera.position.set(P.x,P.y+Math.sin(P.bob)*.025,P.z);camera.ro
 const VIEWS={
  1:{p:[30,A.base+23,-8],t:[-14,A.base+3,-58],f:48,e:1.55,h:1.9},
  2:{e:1.22,h:1.9,p:[xc(1)+.35,1.65,2.6],t:[xc(17)-.1,hAt(15)+2.4,-17],f:64},
- 3:{e:1.15,h:1.45,p:[3.4,A.base+4.6,-27.5],t:[-8.6,A.base+3.5,-53],f:44}};
+ 3:{e:1.15,h:1.45,p:[3.4+shiftAt(27.5),A.base+4.6,-27.5],t:[-8.6,A.base+3.5,-53],f:44}};
 let envDone=false;
 function prepare(){if(envDone)return;envDone=true;const eye=V(xc(1)+.35,1.65,2.6);
  const near=(l,n)=>l.filter(p=>p[2]<1&&p[2]>-34).sort((a,b)=>eye.distanceTo(V(a[0],a[1],a[2]))-eye.distanceTo(V(b[0],b[1],b[2]))).slice(0,n);let i=0;
@@ -560,7 +581,7 @@ function shotAt(t){const b=A.base;
   return {p:[xc(s),y,-s],t:[xc(a),ySm(a)+mix(2.7,2.2,u),-a],f:62,day:mix(.42,.6,(t-6)/14),front:t<12?-9+122*Math.pow(Math.max(0,(t-6.5)/5.3),1.7):1000,e:1.05,h:1.15}}
  if(t<27){const u=(t-20)/7,k=mix(u,ease(u),.5),p=deckPath.getPointAt(k),w=ease((k-.04)/.4),up=ease((k-.3)/.45);
   const look=mv([-7,b+4.2,-52],[p.x-5,p.y+mix(1.2,2.1,up),-50.3],ease((k-.32)/.4));return {p:p.toArray(),t:look,f:66,day:mix(.58,.66,u),front:1000,e:1.0,h:1.2}}
- const u=ease((t-27)/5),far=ease((t-27)/3.5);return {p:mv([2.2,b+7,-29],[26,b+22,-9],u),t:mv([-9,b+4,-53],[-11,b-4,-56],u),f:mix(52,47,u),day:mix(.2,.9,ease((t-27)/3.6)),front:1000,e:mix(1.25,1.72,far),h:mix(1.35,4.6,far),far,fog:mix(.0032,.0012,far),filter:`brightness(${1+.14*far}) contrast(${1+.1*far})`}}
+ const u=ease((t-27)/5),far=ease((t-27)/3.5);return {p:mv([2.2+shiftAt(29),b+7,-29],[26,b+22,-9],u),t:mv([-9,b+4,-53],[-11,b-4,-56],u),f:mix(52,47,u),day:mix(.2,.9,ease((t-27)/3.6)),front:1000,e:mix(1.25,1.72,far),h:mix(1.35,4.6,far),far,fog:mix(.0032,.0012,far),filter:`brightness(${1+.14*far}) contrast(${1+.1*far})`}}
 const CREDITS=[['Σ64','CC BY 3.0','File:A-Mei_Tea_House_20110909b.jpg'],['ume-y','CC BY 2.0','File:A-Mei_Tea_House_in_Jiufen.jpg'],['Supanut Arunoprayote','CC BY 4.0','File:Jiufen_Amei_Tea_House_08.23.jpg'],['Sunkenbean','CC BY-SA 4.0','File:Jiufen_at_night_lantern_glow.jpg'],['y-yoshiike','CC BY 3.0','File:九份_豎崎路,_Taiwan_-_panoramio.jpg'],['Chensiyuan','CC BY-SA 4.0','File:1_jiufen_panorama_2015.jpg']];
 const out2=document.createElement('canvas');out2.width=1920;out2.height=1080;const g2=out2.getContext('2d');
 function frame(t){const c=shotAt(t),far=c.far||0;setTime(c.day);scene.fog.density=c.fog||.0032;uS.value=1+.45*far;uH.value*=1-.25*far;uL.value*=1-.3*far;bloom.strength*=1-.5*far;

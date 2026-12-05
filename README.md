@@ -4,6 +4,8 @@
 
 公開ページ: https://hito1120-crypto.github.io/jiufen-light/
 
+質感を高めた real版(重め、PC向け): https://hito1120-crypto.github.io/jiufen-light/real/
+
 ## 1. 再現の範囲
 
 豎崎路の石段約100m(モデル上の長さ)と阿妹茶樓周辺のみ。ほかは省略か簡略化。店内と人物は作り込んでいません。石段下の先の家並みは景色です。

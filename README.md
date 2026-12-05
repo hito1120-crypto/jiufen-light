@@ -4,7 +4,7 @@
 
 公開ページ: https://hito1120-crypto.github.io/jiufen-light/
 
-質感を高めた real版(重め、PC向け): https://hito1120-crypto.github.io/jiufen-light/real/
+現在の公開ページは質感を高めた real版です(重めで、PC向き)。以前の v2 は https://hito1120-crypto.github.io/jiufen-light/v2/ で見られます。
 
 ## 1. 再現の範囲
 
@@ -34,14 +34,20 @@
 
 ## 7. 提灯
 
-このモデルでは521個。数・大きさ・配置・揺れは演出で、実際の数や位置ではありません。
+このモデルでは531個。数・大きさ・配置・揺れは演出で、実際の数や位置ではありません。
 
 ## 8. 質感・色・光
 
-石段・窓・屋根・看板・提灯の質感は手続き生成、通りの建物の壁はCC0素材。色、夕暮れの空、霧、灯り、時間の変化は演出です。
+このページは質感を高めた「real版」です。通りの建物の壁、屋根、木部は Poly Haven のCC0素材、石段の石板・窓・看板・提灯の質感は手続き生成、左手の石垣は色を付けた多面体です。素材は実物の石や瓦ではありません。
+
+描画はブラウザ内のリアルタイム描画(Three.js / WebGL)で、パストレーシングではありません。濡れた石段の反射は、石段下の近くの提灯84個と窓28か所の光だけを計算で映し、周囲の映り込みは石段下付近で一度撮った画像による近似です。
+
+窓の室内の奥行き、提灯の紙の透け、接地部の陰影、もや、ぼけ、光のにじみは画面上の処理です。窓枠、雨どい、室外機は演出で足しました。色、夕暮れの空、灯り、時間の変化も演出です。
 
 - Red Brick 03 / Rob Tuytel (CC0) — https://polyhaven.com/a/red_brick_03
 - Rough Plasterbrick 05 / Rob Tuytel (CC0) — https://polyhaven.com/a/rough_plasterbrick_05
+- Grey Roof Tiles 02 / Rob Tuytel (CC0) — https://polyhaven.com/a/grey_roof_tiles_02
+- Weathered Brown Planks / Dimitrios Savva, Rico Cilliers (CC0) — https://polyhaven.com/a/weathered_brown_planks
 
 ## 9. 参考写真
 
